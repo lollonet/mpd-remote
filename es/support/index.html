@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soporte de MPD Remote</title>
+<meta name="description" content="Soporte de MPD Remote: requisitos, preguntas frecuentes, modo demo, créditos y licencias.">
+<link rel="stylesheet" href="../../style.css"><link rel="alternate" hreflang="it" href="https://lollonet.github.io/mpd-remote/it/support/"><link rel="alternate" hreflang="en" href="https://lollonet.github.io/mpd-remote/en/support/"><link rel="alternate" hreflang="fr" href="https://lollonet.github.io/mpd-remote/fr/support/"><link rel="alternate" hreflang="de" href="https://lollonet.github.io/mpd-remote/de/support/"><link rel="alternate" hreflang="es" href="https://lollonet.github.io/mpd-remote/es/support/">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header><a class="brand" href="../../es/">MPD Remote</a><nav aria-label="Español"><ul><li><a href="../../es/privacy/">Política de privacidad</a></li><li><a href="../../es/support/">Soporte</a></li></ul></nav></header>
+<main id="main">
+<h1>Soporte de MPD Remote</h1><p class="meta">Última actualización: 14 de diciembre de 2026 · MPD Remote 0.1.0</p>
+<p>MPD Remote es un mando a distancia para iPhone y iPad que controla un servidor <a href="https://www.musicpd.org/">Music Player Daemon</a> (MPD) de tu red. Exploras la biblioteca, eliges la música, gestionas la cola y las listas y controlas la reproducción. La app no contiene música ni es un servicio de streaming: reproduce lo que hay en tu servidor.</p>
+<h2>Qué necesitas</h2>
+<ul><li>Un servidor MPD al que llegue tu teléfono, normalmente en la red local (por ejemplo una Raspberry Pi o un NAS).</li><li>MPD 0.21 o posterior, para copiar la biblioteca al dispositivo.</li><li>Un iPhone o iPad con iOS 15 o posterior.</li><li>La dirección y el puerto del servidor (normalmente 6600) y, si la has puesto, su contraseña.</li></ul>
+<h2>Primera configuración</h2>
+<ol><li>Abre la app y toca <strong>Configurar servidor</strong>.</li><li>Toca <strong>Buscar en la red</strong>: los servidores MPD anunciados con Bonjour aparecen en la lista. Si no, elige <strong>Añadir servidor</strong> y escribe el host y el puerto.</li><li>Permite el acceso a la red local cuando iOS lo pida: hace falta para encontrar y controlar el servidor.</li><li>La primera vez, la app copia la lista de canciones. Con bibliotecas grandes puede tardar un poco.</li></ol>
+<h2>Probar sin servidor</h2>
+<p>En la pantalla «Ningún servidor conectado», toca <strong>Probar sin servidor</strong>. La app se abre con una biblioteca inventada de nueve álbumes, con una cola, dos listas y dos salidas de audio. No usa la red, no produce sonido y no guarda nada. Un aviso arriba indica que estás en la demo; <strong>Salir</strong> vuelve a la app real.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>La app no encuentra mi servidor.</h3>
+<p>El teléfono y el servidor deben estar en la misma red, y el servidor debe anunciarse con Bonjour (<code>_mpd._tcp</code>). Si no, añade el servidor a mano con su dirección y puerto. Comprueba también que la app tenga el permiso <strong>Red local</strong> en los Ajustes de iOS.</p>
+<h3>El servidor pide una contraseña.</h3>
+<p>Escríbela en el formulario del servidor. La app la guarda en el llavero de iOS y no vuelve a mostrarla.</p>
+<h3>¿La app reproduce música en el teléfono?</h3>
+<p>Por defecto no: controla el servidor, que reproduce en sus propias salidas. Si tu MPD tiene una salida HTTP, puedes introducir su dirección y tocar <strong>Escuchar aquí</strong>.</p>
+<h3>¿Por qué no hay foto de un artista?</h3>
+<p>Las fotos vienen de MusicBrainz, Wikidata y Wikimedia Commons, y solo si existe una imagen con licencia libre. Funcionan mejor si tus archivos llevan etiquetas MusicBrainz. Puedes desactivar la función en Ajustes.</p>
+<h3>¿Dónde está la biografía de un artista?</h3>
+<p>En la página de un artista o de un álbum, toca el botón ⓘ. Ves las primeras frases del artículo de Wikipedia, en el idioma de la app o en inglés, y un enlace al artículo completo. Hace falta conexión a internet. La demo no la tiene.</p>
+<h3>¿Puedo usar la biblioteca sin conexión?</h3>
+<p>Sí: álbumes, artistas, géneros y búsqueda funcionan con la copia guardada. La cola, las carátulas, las listas y los controles necesitan el servidor.</p>
+<h3>¿Cómo me paso a otro teléfono?</h3>
+<p><strong>Ajustes → Exportar datos</strong> crea un archivo con servidores, favoritos y preferencias; <strong>Importar datos</strong> lo lee en el nuevo dispositivo. Las contraseñas no van en el archivo: se escriben de nuevo.</p>
+<h3>¿Cómo borro mis datos?</h3>
+<p>Consulta la <a href="../privacy/">política de privacidad</a>.</p>
+<h2>Créditos y licencias</h2>
+<ul><li>Las fotos de artistas vienen de Wikimedia Commons. Cada imagen tiene su propia licencia libre; autor, licencia y fuente están en Ajustes → Fotos de artistas → Créditos de las fotos.</li><li>Los datos de artistas vienen de <a href="https://musicbrainz.org/doc/About/Data_License">MusicBrainz</a> y de Wikidata, publicados con licencia CC0.</li><li>Las biografías vienen de Wikipedia, con licencia CC BY-SA; cada texto enlaza a su artículo.</li><li>MPD Remote está construida con Flutter y bibliotecas de código abierto. La lista completa y los textos de las licencias están en la app: <strong>Ajustes → Información → Licencias</strong>.</li><li>Music Player Daemon, MusicBrainz, Wikimedia, Wikidata y Wikipedia son marcas de sus respectivos titulares. MPD Remote no está afiliada a ninguno de ellos.</li></ul>
+<h2>Contacto</h2><p>Para preguntas o avisos, abre una incidencia aquí: <a href="https://github.com/lollonet/mpd-remote/issues">https://github.com/lollonet/mpd-remote/issues</a></p>
+</main>
+<footer><p>MPD Remote no está afiliada a Music Player Daemon, MusicBrainz, Wikimedia, Wikidata ni Wikipedia.</p><p>Otros idiomas:</p><ul class="langs"><li><a href="../../it/support/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../en/support/" hreflang="en" lang="en">English</a></li><li><a href="../../fr/support/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../de/support/" hreflang="de" lang="de">Deutsch</a></li></ul></footer>
+</body></html>

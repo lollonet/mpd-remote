@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supporto di MPD Remote</title>
+<meta name="description" content="Supporto per MPD Remote: requisiti, domande frequenti, modalità demo, crediti e licenze.">
+<link rel="stylesheet" href="../../style.css"><link rel="alternate" hreflang="it" href="https://lollonet.github.io/mpd-remote/it/support/"><link rel="alternate" hreflang="en" href="https://lollonet.github.io/mpd-remote/en/support/"><link rel="alternate" hreflang="fr" href="https://lollonet.github.io/mpd-remote/fr/support/"><link rel="alternate" hreflang="de" href="https://lollonet.github.io/mpd-remote/de/support/"><link rel="alternate" hreflang="es" href="https://lollonet.github.io/mpd-remote/es/support/">
+</head><body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header><a class="brand" href="../../it/">MPD Remote</a><nav aria-label="Italiano"><ul><li><a href="../../it/privacy/">Informativa sulla privacy</a></li><li><a href="../../it/support/">Supporto</a></li></ul></nav></header>
+<main id="main">
+<h1>Supporto di MPD Remote</h1><p class="meta">Ultimo aggiornamento: 14 dicembre 2026 · MPD Remote 0.1.0</p>
+<p>MPD Remote è un telecomando per iPhone e iPad che controlla un server <a href="https://www.musicpd.org/">Music Player Daemon</a> (MPD) della tua rete. Sfogli la libreria, scegli la musica, gestisci la coda e le playlist e controlli la riproduzione. L’app non contiene musica e non è un servizio di streaming: suona ciò che c’è sul tuo server.</p>
+<h2>Che cosa serve</h2>
+<ul><li>Un server MPD raggiungibile dal telefono, di norma sulla rete locale (per esempio un Raspberry Pi o un NAS).</li><li>MPD 0.21 o successivo per copiare la libreria sul dispositivo.</li><li>iPhone o iPad con iOS 15 o successivo.</li><li>Indirizzo e porta del server (di solito la porta 6600) e, se l’hai impostata, la password.</li></ul>
+<h2>Prima configurazione</h2>
+<ol><li>Apri l’app e tocca <strong>Configura server</strong>.</li><li>Tocca <strong>Cerca in rete</strong>: i server MPD con Bonjour compaiono in elenco. Altrimenti scegli <strong>Aggiungi server</strong> e scrivi host e porta.</li><li>Consenti l’accesso alla rete locale quando iOS lo chiede: serve per trovare e controllare il server.</li><li>La prima volta l’app copia l’elenco dei brani: può richiedere un po’ di tempo con librerie grandi.</li></ol>
+<h2>Provare senza server</h2>
+<p>Sulla schermata «Nessun server connesso» tocca <strong>Prova senza server</strong>. L’app si apre su una libreria inventata di nove album, con una coda, due playlist e due uscite audio. Non usa la rete, non produce suono e non salva nulla. Un banner in alto ricorda che sei nella demo; <strong>Esci</strong> torna all’app vera.</p>
+<h2>Domande frequenti</h2>
+<h3>L’app non trova il mio server.</h3>
+<p>Il telefono e il server devono essere sulla stessa rete e il server deve annunciarsi con Bonjour (<code>_mpd._tcp</code>). In alternativa aggiungi il server a mano con indirizzo e porta. Controlla anche che iOS abbia il permesso <strong>Rete locale</strong> per l’app, in Impostazioni di iOS.</p>
+<h3>Il server chiede una password.</h3>
+<p>Scrivila nel modulo del server. L’app la salva nel portachiavi di iOS e non la mostra più.</p>
+<h3>L’app riproduce la musica sul telefono?</h3>
+<p>Di base no: comanda il server, che suona sulle sue uscite. Se il tuo MPD ha un’uscita HTTP, puoi inserire il suo indirizzo e premere <strong>Ascolta qui</strong>.</p>
+<h3>Perché non vedo la foto di un artista?</h3>
+<p>Le foto vengono da MusicBrainz, Wikidata e Wikimedia Commons e solo se esiste un’immagine con licenza libera. Funzionano meglio se i brani hanno i tag MusicBrainz. Puoi spegnere la funzione in Impostazioni.</p>
+<h3>Dove trovo la biografia di un artista?</h3>
+<p>Nella pagina di un artista o di un album tocca il pulsante ⓘ. Vedi le prime frasi della voce di Wikipedia, nella lingua dell’app o in inglese, e il link alla voce intera. Serve la connessione a internet. Nella demo non c’è.</p>
+<h3>Posso usare la libreria senza connessione?</h3>
+<p>Sì: album, artisti, generi e ricerca funzionano dalla copia salvata. Coda, copertine, playlist e controlli richiedono il server.</p>
+<h3>Come cambio telefono?</h3>
+<p><strong>Impostazioni → Esporta dati</strong> crea un file con server, preferiti e preferenze; <strong>Importa dati</strong> lo legge sul nuovo dispositivo. Le password non sono nel file: si riscrivono.</p>
+<h3>Come cancello i miei dati?</h3>
+<p>Vedi l’<a href="../privacy/">informativa sulla privacy</a>.</p>
+<h2>Crediti e licenze</h2>
+<ul><li>Le foto degli artisti vengono da Wikimedia Commons. Ogni immagine ha la sua licenza libera; autore, licenza e fonte sono in Impostazioni → Foto degli artisti → Crediti delle foto.</li><li>I dati sugli artisti vengono da <a href="https://musicbrainz.org/doc/About/Data_License">MusicBrainz</a> e da Wikidata, resi disponibili con licenza CC0.</li><li>Le biografie vengono da Wikipedia, con licenza CC BY-SA; sotto ogni testo c’è il link alla voce.</li><li>MPD Remote è costruita con Flutter e con librerie open source. L’elenco completo e i testi delle licenze sono nell’app: <strong>Impostazioni → Informazioni → Licenze</strong>.</li><li>Music Player Daemon, MusicBrainz, Wikimedia, Wikidata e Wikipedia sono marchi dei rispettivi titolari. MPD Remote non è affiliata a nessuno di essi.</li></ul>
+<h2>Contatti</h2><p>Per domande o segnalazioni apri una segnalazione qui: <a href="https://github.com/lollonet/mpd-remote/issues">https://github.com/lollonet/mpd-remote/issues</a></p>
+</main>
+<footer><p>MPD Remote non è affiliata a Music Player Daemon, MusicBrainz, Wikimedia, Wikidata o Wikipedia.</p><p>Altre lingue:</p><ul class="langs"><li><a href="../../en/support/" hreflang="en" lang="en">English</a></li><li><a href="../../fr/support/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../de/support/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/support/" hreflang="es" lang="es">Español</a></li></ul></footer>
+</body></html>

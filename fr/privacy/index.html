@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Politique de confidentialité de MPD Remote</title>
+<meta name="description" content="Ce que MPD Remote fait de vos données : pas de compte, pas d’analyse, pas de publicité. Vos données restent sur votre appareil.">
+<link rel="stylesheet" href="../../style.css"><link rel="alternate" hreflang="it" href="https://lollonet.github.io/mpd-remote/it/privacy/"><link rel="alternate" hreflang="en" href="https://lollonet.github.io/mpd-remote/en/privacy/"><link rel="alternate" hreflang="fr" href="https://lollonet.github.io/mpd-remote/fr/privacy/"><link rel="alternate" hreflang="de" href="https://lollonet.github.io/mpd-remote/de/privacy/"><link rel="alternate" hreflang="es" href="https://lollonet.github.io/mpd-remote/es/privacy/">
+</head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><a class="brand" href="../../fr/">MPD Remote</a><nav aria-label="Français"><ul><li><a href="../../fr/privacy/">Politique de confidentialité</a></li><li><a href="../../fr/support/">Assistance</a></li></ul></nav></header>
+<main id="main">
+<h1>Politique de confidentialité de MPD Remote</h1><p class="meta">Dernière mise à jour: 14 décembre 2026 · MPD Remote 0.1.0</p>
+<p>MPD Remote est une télécommande pour votre propre serveur Music Player Daemon (MPD). Le développeur ne reçoit aucune donnée de l’app et n’exploite aucun serveur qui en collecte.</p>
+<h2>En bref</h2>
+<ul><li>Aucun compte.</li><li>Aucune analyse, aucune publicité, aucun suivi.</li><li>Les profils de serveurs, les favoris, les réglages et la copie de la bibliothèque restent sur votre appareil.</li><li>Le mot de passe du serveur MPD est conservé dans le Trousseau iOS.</li><li>L’app ne communique qu’avec le serveur MPD que vous choisissez.</li><li>Pour les portraits et les biographies des artistes, l’app interroge des services publics : MusicBrainz, Wikidata, Wikimedia Commons et Wikipédia. Les portraits peuvent être désactivés ; une biographie n’est demandée que lorsque vous le voulez.</li></ul>
+<h2>Ce qui reste sur votre appareil</h2>
+<ul><li>Les serveurs que vous ajoutez : nom, adresse et port.</li><li>Le mot de passe de chaque serveur, dans le Trousseau iOS, sur cet appareil uniquement.</li><li>Les favoris, les recherches récentes (les 20 dernières par serveur, désactivables), les réglages et les adresses des flux audio.</li><li>Une copie de la liste des morceaux du serveur, pour utiliser la bibliothèque sans connexion.</li><li>Les logos de stations de radio que vous choisissez dans votre photothèque. L’app utilise le sélecteur du système : elle ne voit que l’image choisie, pas toute la photothèque.</li><li>Les portraits d’artistes déjà téléchargés, avec l’auteur, la licence et la source.</li></ul>
+<p>Le développeur ne peut rien lire de tout cela. Les sauvegardes de l’appareil que vous faites avec Apple peuvent inclure une partie de ces fichiers, selon vos réglages iOS.</p>
+<h2>Avec qui l’app communique</h2>
+<h3>Votre serveur MPD</h3>
+<p>L’app se connecte au serveur, au port et avec le mot de passe que vous saisissez. Quand vous touchez « Chercher sur le réseau », elle cherche les serveurs MPD sur votre réseau local (Bonjour). Le protocole MPD n’est normalement pas chiffré : utilisez-le sur un réseau de confiance.</p>
+<h3>Portraits d’artistes</h3>
+<p>Pour les artistes affichés à l’écran, l’app demande un portrait à des services publics, avec des limites de fréquence :</p>
+<ul><li><strong>MusicBrainz</strong> : reçoit l’identifiant MusicBrainz de l’artiste, si vos fichiers le contiennent dans leurs balises. À défaut, il reçoit le nom de l’artiste et jusqu’à trois titres d’albums.</li><li><strong>Wikidata</strong> : reçoit l’identifiant de l’artiste ou l’élément lié, pour trouver l’image.</li><li><strong>Wikimedia Commons</strong> : reçoit le nom du fichier image et fournit une miniature.</li></ul>
+<p>Comme pour toute requête internet, ces services reçoivent aussi votre adresse IP et l’en-tête User-Agent, qui contient le nom et la version de l’app et un contact du projet. Nous n’envoyons rien d’autre : aucun identifiant d’appareil, aucune donnée de compte, aucune trace de ce que vous écoutez. L’app n’utilise que des images sous licence libre et affiche l’auteur, la licence et la source dans <strong>Réglages → Photos des artistes → Crédits photo</strong> et sur la page de l’artiste.</p>
+<p>Cette fonction est activée par défaut. Pour la désactiver : <strong>Réglages → Photos d’artistes sur internet</strong>. Tant qu’elle est désactivée, l’app ne demande aucun portrait. Les biographies sont à part : voir ci-dessous.</p>
+<p>Ce que ces services font des requêtes dépend d’eux : voir la <a href="https://metabrainz.org/privacy">politique de confidentialité de MetaBrainz (MusicBrainz)</a> et la <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">politique de confidentialité de la Fondation Wikimedia</a>.</p>
+<h3>Biographies d’artistes</h3>
+<p>Une biographie n’apparaît que si vous touchez le bouton ⓘ (« Biographie sur Wikipédia ») sur la page d’un artiste ou d’un album. À ce moment l’app :</p>
+<ul><li>envoie à Wikidata l’identifiant MusicBrainz de l’artiste ; si vos fichiers ne l’ont pas, elle envoie d’abord à MusicBrainz le nom et jusqu’à trois titres d’albums ; si MusicBrainz ne répond pas, elle envoie le nom et ces titres à Wikidata ;</li><li>demande à Wikipédia le début de l’article, dans la langue de l’app ou, à défaut, en anglais.</li></ul>
+<p>Le texte est affiché et n’est pas enregistré sur l’appareil. Wikipédia reçoit votre adresse IP ainsi que le nom et la version de l’app, sans contact. L’interrupteur des photos ne concerne pas les biographies : si vous ne voulez rien envoyer, ne touchez pas le bouton.</p>
+<h3>Autres services</h3>
+<ul><li>Cette version <strong>ne contacte pas fanart.tv</strong>.</li><li>Si vous saisissez l’adresse d’un flux audio, l’app l’ouvre pour le lire sur le téléphone. Ce serveur voit votre requête comme celle de n’importe quel lecteur audio.</li><li>Si vous touchez un lien de crédit, un lien d’article Wikipédia ou « Rechercher sur Wikipédia », la page s’ouvre dans le navigateur de l’appareil.</li><li>Le mode « Essayer sans serveur » n’utilise pas le réseau et n’enregistre rien.</li></ul>
+<h2>Ce que nous ne faisons pas</h2>
+<ul><li>Nous ne collectons aucune donnée personnelle.</li><li>Nous n’utilisons aucun outil tiers d’analyse ni de rapport de plantage.</li><li>Nous n’affichons aucune publicité et ne vous suivons pas d’une app ou d’un site à l’autre.</li><li>Nous ne vendons ni ne partageons aucune donnée.</li></ul>
+<h2>Comment supprimer vos données</h2>
+<ul><li><strong>Photos des artistes :</strong> Réglages → Photos des artistes → Supprimer les photos enregistrées.</li><li><strong>Copie de la bibliothèque :</strong> Réglages → Vider le cache de ce serveur.</li><li><strong>Un serveur avec son mot de passe, ses favoris et ses recherches :</strong> Serveurs → Supprimer.</li><li><strong>Recherches récentes :</strong> Effacer l’historique dans la recherche, ou désactivez Mémoriser les recherches.</li><li><strong>Tout :</strong> retirez vos serveurs dans l’app, puis supprimez l’app.</li></ul>
+<p>Restent : les fichiers que vous avez exportés vous-même, les sauvegardes déjà faites, les données de votre serveur MPD et ce que les services de portraits ont journalisé à partir des requêtes déjà reçues.</p>
+<h2>Modifications</h2>
+<p>Si nous modifions cette politique, nous mettons à jour la date en haut et le texte de cette page.</p>
+<h2>Contact</h2><p>Pour toute question ou tout signalement, ouvrez un ticket ici : <a href="https://github.com/lollonet/mpd-remote/issues">https://github.com/lollonet/mpd-remote/issues</a></p>
+</main>
+<footer><p>MPD Remote n’est affiliée ni à Music Player Daemon, ni à MusicBrainz, ni à Wikimedia, ni à Wikidata, ni à Wikipédia.</p><p>Autres langues:</p><ul class="langs"><li><a href="../../it/privacy/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../en/privacy/" hreflang="en" lang="en">English</a></li><li><a href="../../de/privacy/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/privacy/" hreflang="es" lang="es">Español</a></li></ul></footer>
+</body></html>

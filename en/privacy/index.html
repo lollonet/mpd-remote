@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPD Remote privacy policy</title>
+<meta name="description" content="What MPD Remote does with your data: no account, no analytics, no ads. Your data stays on your device.">
+<link rel="stylesheet" href="../../style.css"><link rel="alternate" hreflang="it" href="https://lollonet.github.io/mpd-remote/it/privacy/"><link rel="alternate" hreflang="en" href="https://lollonet.github.io/mpd-remote/en/privacy/"><link rel="alternate" hreflang="fr" href="https://lollonet.github.io/mpd-remote/fr/privacy/"><link rel="alternate" hreflang="de" href="https://lollonet.github.io/mpd-remote/de/privacy/"><link rel="alternate" hreflang="es" href="https://lollonet.github.io/mpd-remote/es/privacy/">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="../../en/">MPD Remote</a><nav aria-label="English"><ul><li><a href="../../en/privacy/">Privacy policy</a></li><li><a href="../../en/support/">Support</a></li></ul></nav></header>
+<main id="main">
+<h1>MPD Remote privacy policy</h1><p class="meta">Last updated: December 14, 2026 · MPD Remote 0.1.0</p>
+<p>MPD Remote is a remote control for your own Music Player Daemon (MPD) server. The developer receives no data from the app and runs no server that collects it.</p>
+<h2>In short</h2>
+<ul><li>No account.</li><li>No analytics, no advertising, no tracking.</li><li>Server profiles, favorites, settings and the library copy stay on your device.</li><li>The MPD server password is kept in the iOS Keychain.</li><li>The app talks to the MPD server you choose.</li><li>For artist portraits and biographies, the app queries public services: MusicBrainz, Wikidata, Wikimedia Commons and Wikipedia. Portraits can be turned off; a biography is fetched only when you ask for it.</li></ul>
+<h2>What stays on your device</h2>
+<ul><li>The servers you add: name, address and port.</li><li>The password of each server, in the iOS Keychain, on this device only.</li><li>Favorites, recent searches (the last 20 per server, which you can turn off), settings and audio stream addresses.</li><li>A copy of the server’s track list, so the library works without a connection.</li><li>Radio station logos you pick from your photo library. The app uses the system picker: it sees only the image you choose, not your whole library.</li><li>Artist portraits already downloaded, with author, license and source.</li></ul>
+<p>The developer cannot read any of this. Device backups that you make with Apple may include some of these files, depending on your iOS settings.</p>
+<h2>Who the app talks to</h2>
+<h3>Your MPD server</h3>
+<p>The app connects to the server, port and password that you enter. When you tap “Search Network”, it looks for MPD servers on your local network (Bonjour). The MPD protocol is normally not encrypted: use it on a network you trust.</p>
+<h3>Artist portraits</h3>
+<p>For the artists you see on screen, the app asks public services for a portrait, within rate limits:</p>
+<ul><li><strong>MusicBrainz</strong>: receives the artist’s MusicBrainz ID, if your files carry it in their tags. If there is none, it receives the artist’s name and up to three album titles.</li><li><strong>Wikidata</strong>: receives the artist’s ID or the linked item, to find the image.</li><li><strong>Wikimedia Commons</strong>: receives the image file name and serves a thumbnail.</li></ul>
+<p>As with any internet request, these services also receive your IP address and the User-Agent header, which holds the app’s name and version and a contact for the project. We send nothing else: no device identifier, no account data, no record of what you play. The app uses only freely licensed images and shows the author, license and source in <strong>Settings → Artist Photos → Photo Credits</strong> and on the artist’s page.</p>
+<p>This feature is on by default. To turn it off: <strong>Settings → Artist Photos from the Internet</strong>. While it is off, the app asks for no portraits. Biographies are separate: see below.</p>
+<p>What those services do with requests is up to them: see the <a href="https://metabrainz.org/privacy">MetaBrainz (MusicBrainz) privacy policy</a> and the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation privacy policy</a>.</p>
+<h3>Artist biographies</h3>
+<p>A biography appears only if you tap the ⓘ button (“Biography from Wikipedia”) on an artist’s or album’s page. At that moment the app:</p>
+<ul><li>sends Wikidata the artist’s MusicBrainz ID; if your files do not have it, it first sends MusicBrainz the name and up to three album titles; if MusicBrainz does not answer, it sends the name and those titles to Wikidata;</li><li>asks Wikipedia for the opening of the article, in the app’s language or, failing that, in English.</li></ul>
+<p>The text is shown and is not saved on the device. Wikipedia receives your IP address and the app’s name and version, without a contact. The photo switch does not cover biographies: if you do not want anything sent, do not tap the button.</p>
+<h3>Other services</h3>
+<ul><li>This version <strong>does not contact fanart.tv</strong>.</li><li>If you enter an audio stream address, the app opens it to play on the phone. That server sees your request like any audio player.</li><li>If you tap a credit link, a Wikipedia article link or “Search Wikipedia”, the page opens in the device’s browser.</li><li>“Try Without a Server” mode uses no network and saves nothing.</li></ul>
+<h2>What we do not do</h2>
+<ul><li>We do not collect personal data.</li><li>We use no third-party analytics or crash-reporting tools.</li><li>We show no ads and do not track you across apps or websites.</li><li>We do not sell or share data.</li></ul>
+<h2>How to delete your data</h2>
+<ul><li><strong>Artist photos:</strong> Settings → Artist Photos → Delete Saved Photos.</li><li><strong>Library copy:</strong> Settings → Clear This Server’s Cache.</li><li><strong>A server with its password, favorites and searches:</strong> Servers → Delete.</li><li><strong>Recent searches:</strong> Clear History in Search, or turn off Remember Searches.</li><li><strong>Everything:</strong> remove your servers in the app, then delete the app.</li></ul>
+<p>What remains: files you exported yourself, backups already made, the data on your MPD server, and whatever the portrait services logged from requests they already received.</p>
+<h2>Changes</h2>
+<p>If we change this policy, we update the date at the top and the text of this page.</p>
+<h2>Contact</h2><p>For questions or reports, open an issue here: <a href="https://github.com/lollonet/mpd-remote/issues">https://github.com/lollonet/mpd-remote/issues</a></p>
+</main>
+<footer><p>MPD Remote is not affiliated with Music Player Daemon, MusicBrainz, Wikimedia, Wikidata or Wikipedia.</p><p>Other languages:</p><ul class="langs"><li><a href="../../it/privacy/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../fr/privacy/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../de/privacy/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../es/privacy/" hreflang="es" lang="es">Español</a></li></ul></footer>
+</body></html>

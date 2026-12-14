@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPD Remote – Support</title>
+<meta name="description" content="Support für MPD Remote: Voraussetzungen, häufige Fragen, Demo-Modus, Danksagungen und Lizenzen.">
+<link rel="stylesheet" href="../../style.css"><link rel="alternate" hreflang="it" href="https://lollonet.github.io/mpd-remote/it/support/"><link rel="alternate" hreflang="en" href="https://lollonet.github.io/mpd-remote/en/support/"><link rel="alternate" hreflang="fr" href="https://lollonet.github.io/mpd-remote/fr/support/"><link rel="alternate" hreflang="de" href="https://lollonet.github.io/mpd-remote/de/support/"><link rel="alternate" hreflang="es" href="https://lollonet.github.io/mpd-remote/es/support/">
+</head><body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header><a class="brand" href="../../de/">MPD Remote</a><nav aria-label="Deutsch"><ul><li><a href="../../de/privacy/">Datenschutzerklärung</a></li><li><a href="../../de/support/">Support</a></li></ul></nav></header>
+<main id="main">
+<h1>MPD Remote – Support</h1><p class="meta">Zuletzt aktualisiert: 14. Dezember 2026 · MPD Remote 0.1.0</p>
+<p>MPD Remote ist eine Fernbedienung für iPhone und iPad, die einen <a href="https://www.musicpd.org/">Music-Player-Daemon</a>-Server (MPD) in Ihrem Netzwerk steuert. Sie durchsuchen die Mediathek, wählen Musik, verwalten Warteschlange und Playlists und steuern die Wiedergabe. Die App enthält keine Musik und ist kein Streamingdienst: Sie spielt, was auf Ihrem Server liegt.</p>
+<h2>Was Sie brauchen</h2>
+<ul><li>Einen MPD-Server, den Ihr Telefon erreicht, meist im lokalen Netzwerk (zum Beispiel ein Raspberry Pi oder ein NAS).</li><li>MPD 0.21 oder neuer, um die Mediathek auf das Gerät zu kopieren.</li><li>Ein iPhone oder iPad mit iOS 15 oder neuer.</li><li>Adresse und Port des Servers (meist 6600) und, falls gesetzt, sein Passwort.</li></ul>
+<h2>Erste Einrichtung</h2>
+<ol><li>Öffnen Sie die App und tippen Sie auf <strong>Server einrichten</strong>.</li><li>Tippen Sie auf <strong>Im Netzwerk suchen</strong>: MPD-Server, die per Bonjour bekannt sind, erscheinen in der Liste. Andernfalls wählen Sie <strong>Server hinzufügen</strong> und geben Host und Port ein.</li><li>Erlauben Sie den Zugriff auf das lokale Netzwerk, wenn iOS fragt: Er wird gebraucht, um den Server zu finden und zu steuern.</li><li>Beim ersten Mal kopiert die App die Titelliste. Bei großen Mediatheken kann das dauern.</li></ol>
+<h2>Ohne Server testen</h2>
+<p>Tippen Sie auf dem Bildschirm „Kein Server verbunden“ auf <strong>Ohne Server testen</strong>. Die App öffnet sich mit einer erfundenen Mediathek aus neun Alben, mit Warteschlange, zwei Playlists und zwei Audioausgängen. Sie nutzt kein Netzwerk, gibt keinen Ton aus und speichert nichts. Ein Banner oben weist darauf hin, dass Sie in der Demo sind; <strong>Beenden</strong> führt zurück zur echten App.</p>
+<h2>Häufige Fragen</h2>
+<h3>Die App findet meinen Server nicht.</h3>
+<p>Telefon und Server müssen im selben Netzwerk sein, und der Server muss sich per Bonjour melden (<code>_mpd._tcp</code>). Andernfalls fügen Sie den Server von Hand mit Adresse und Port hinzu. Prüfen Sie auch, ob die App in den iOS-Einstellungen die Berechtigung <strong>Lokales Netzwerk</strong> hat.</p>
+<h3>Der Server verlangt ein Passwort.</h3>
+<p>Geben Sie es im Serverformular ein. Die App legt es im iOS-Schlüsselbund ab und zeigt es nicht mehr an.</p>
+<h3>Spielt die App Musik auf dem Telefon ab?</h3>
+<p>Standardmäßig nein: Sie steuert den Server, der auf seinen eigenen Ausgängen spielt. Hat Ihr MPD einen HTTP-Ausgang, können Sie dessen Adresse eingeben und <strong>Hier hören</strong> antippen.</p>
+<h3>Warum fehlt das Foto eines Künstlers?</h3>
+<p>Fotos stammen von MusicBrainz, Wikidata und Wikimedia Commons, und nur wenn es ein frei lizenziertes Bild gibt. Sie funktionieren am besten, wenn Ihre Dateien MusicBrainz-Tags tragen. Sie können die Funktion in den Einstellungen ausschalten.</p>
+<h3>Wo finde ich die Biografie eines Künstlers?</h3>
+<p>Tippen Sie auf der Seite eines Künstlers oder Albums auf ⓘ. Sie sehen die ersten Sätze des Wikipedia-Artikels, in der Sprache der App oder auf Englisch, und einen Link zum ganzen Artikel. Dafür ist eine Internetverbindung nötig. In der Demo gibt es sie nicht.</p>
+<h3>Kann ich die Mediathek offline nutzen?</h3>
+<p>Ja: Alben, Künstler, Genres und Suche funktionieren mit der gespeicherten Kopie. Warteschlange, Cover, Playlists und Steuerung brauchen den Server.</p>
+<h3>Wie ziehe ich auf ein neues Telefon um?</h3>
+<p><strong>Einstellungen → Daten exportieren</strong> erzeugt eine Datei mit Servern, Favoriten und Einstellungen; <strong>Daten importieren</strong> liest sie auf dem neuen Gerät. Passwörter sind nicht in der Datei: Sie geben sie erneut ein.</p>
+<h3>Wie lösche ich meine Daten?</h3>
+<p>Siehe die <a href="../privacy/">Datenschutzerklärung</a>.</p>
+<h2>Danksagungen und Lizenzen</h2>
+<ul><li>Künstlerfotos stammen von Wikimedia Commons. Jedes Bild hat seine eigene freie Lizenz; Urheber, Lizenz und Quelle stehen unter Einstellungen → Künstlerfotos → Bildnachweise.</li><li>Künstlerdaten stammen von <a href="https://musicbrainz.org/doc/About/Data_License">MusicBrainz</a> und Wikidata, veröffentlicht unter der CC0-Lizenz.</li><li>Biografien stammen aus Wikipedia und stehen unter der Lizenz CC BY-SA; jeder Text verlinkt seinen Artikel.</li><li>MPD Remote ist mit Flutter und Open-Source-Bibliotheken gebaut. Die vollständige Liste und die Lizenztexte finden Sie in der App: <strong>Einstellungen → Info → Lizenzen</strong>.</li><li>Music Player Daemon, MusicBrainz, Wikimedia, Wikidata und Wikipedia sind Marken ihrer jeweiligen Inhaber. MPD Remote steht in keiner Verbindung zu ihnen.</li></ul>
+<h2>Kontakt</h2><p>Bei Fragen oder Meldungen eröffnen Sie hier ein Issue: <a href="https://github.com/lollonet/mpd-remote/issues">https://github.com/lollonet/mpd-remote/issues</a></p>
+</main>
+<footer><p>MPD Remote steht in keiner Verbindung zu Music Player Daemon, MusicBrainz, Wikimedia, Wikidata oder Wikipedia.</p><p>Andere Sprachen:</p><ul class="langs"><li><a href="../../it/support/" hreflang="it" lang="it">Italiano</a></li><li><a href="../../en/support/" hreflang="en" lang="en">English</a></li><li><a href="../../fr/support/" hreflang="fr" lang="fr">Français</a></li><li><a href="../../es/support/" hreflang="es" lang="es">Español</a></li></ul></footer>
+</body></html>
